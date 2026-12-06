@@ -9,7 +9,6 @@
 
 [![GitHub](https://img.shields.io/badge/GitHub-RoshanMehta9-181717?style=for-the-badge&logo=github)](https://github.com/RoshanMehta9)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/roshan-61b212416/)
-[![LeetCode](https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/roshan97090/)
 [![Gmail](https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rajmehta97080@gmail.com)
 
 </div>
@@ -74,8 +73,6 @@ Hi, I'm **Roshan**!
 
 <div align="center">
 
-[![LeetCode](https://img.shields.io/badge/LeetCode-roshan97090-orange?style=for-the-badge&logo=leetcode)](https://leetcode.com/u/roshan97090/)
-
 <img src="https://leetcard.jacoblin.cool/roshan97090?theme=dark&font=Baloo&ext=heatmap" width="90%" />
 
 </div>
@@ -96,8 +93,6 @@ Hi, I'm **Roshan**!
 <a href="https://www.linkedin.com/in/roshan-61b212416/">
 <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin" />
 </a>
-<a href="https://leetcode.com/u/roshan97090/">
-<img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
 </a>
 <a href="mailto:rajmehta97080@gmail.com">
 <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
