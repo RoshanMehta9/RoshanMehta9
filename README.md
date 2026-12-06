@@ -54,13 +54,17 @@ Hi, I'm **Roshan**!
 
 ## 📊 GitHub Statistics
 
+
 <div align="center">
 
+
 <img width="48%" src="https://github-readme-stats.vercel.app/api?username=RoshanMehta9&show_icons=true&theme=tokyonight&hide_border=true" />
-
 <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RoshanMehta9&layout=compact&theme=tokyonight&hide_border=true" />
+<h2 align="center">🔥 GitHub Contribution Streak</h2>
 
-<img width="70%" src="https://streak-stats.demolab.com?user=RoshanMehta9&theme=tokyonight&hide_border=true" />
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=RoshanMehta9&theme=tokyonight&hide_border=true&background=0D1117" />
+</p>
 
 </div>
 
